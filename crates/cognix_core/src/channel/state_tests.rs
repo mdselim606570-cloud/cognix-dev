@@ -3,7 +3,10 @@ use super::derive_http_origin_from_ws_url;
 #[test]
 fn wss_becomes_https_and_strips_path() {
     let got = derive_http_origin_from_ws_url("wss://rtc.app.cognix.khulnasoft.com/graphql/v2");
-    assert_eq!(got.as_deref(), Some("https://rtc.app.cognix.khulnasoft.com"));
+    assert_eq!(
+        got.as_deref(),
+        Some("https://rtc.app.cognix.khulnasoft.com")
+    );
 }
 
 #[test]

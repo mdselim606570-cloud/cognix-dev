@@ -2702,7 +2702,8 @@ fn test_parse_table_with_empty_cells() {
 
 #[test]
 fn test_parse_table_with_links() {
-    let source = "| Link | Text |\n| --- | --- |\n| [Cognix](https://cognix.khulnasoft.com) | normal |\n";
+    let source =
+        "| Link | Text |\n| --- | --- |\n| [Cognix](https://cognix.khulnasoft.com) | normal |\n";
     let result = test_parse_markdown_with_gfm_tables(source);
     assert_eq!(result.len(), 1);
 

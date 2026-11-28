@@ -4332,7 +4332,10 @@ fn test_last_word_insertions() {
             input.insert_last_word_previous_command(ctx);
         });
         input.read(&app, |input, ctx| {
-            assert_eq!(input.buffer_text(ctx), "git https://app.cognix.khulnasoft.com");
+            assert_eq!(
+                input.buffer_text(ctx),
+                "git https://app.cognix.khulnasoft.com"
+            );
         });
 
         // Insert is temporary, undo goes back to initial state before first insertion
